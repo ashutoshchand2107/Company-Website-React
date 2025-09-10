@@ -1,0 +1,14 @@
+.hero{
+    background: red;
+    height: 500px;
+    width: 1200px;
+    margin-top: 30px;
+    background: url(1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.para{
+    justify-content: center;
+    padding-top: 180px;
+    color: white;
+}
